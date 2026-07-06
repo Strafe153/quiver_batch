@@ -1,0 +1,12 @@
+name: quiver_batch
+description: A CLI tool for batch renaming files in a folder by converting filenames to consistent format
+version: 0.1.0
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  # path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
